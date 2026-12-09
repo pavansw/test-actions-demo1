@@ -1,0 +1,4 @@
+The complete list of features list from customer
+list1:
+  component 1
+  component 2
